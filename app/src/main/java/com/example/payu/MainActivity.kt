@@ -27,7 +27,7 @@ class MainActivity : ComponentActivity() {
             }
         }
     }
-
+//git remote set-url origin https://github.com/ankit12198/payu_payment_gateway.git
 }
 
 @Preview(showBackground = true)
